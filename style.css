@@ -152,7 +152,7 @@ body {
 .main {
   max-width: 600px;
   margin: 0 auto;
-  padding: 3rem 1.25rem calc(2rem + env(safe-area-inset-bottom));
+  padding: 1.75rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom));
   opacity: 0;
   transform: translateY(12px);
   transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
@@ -165,12 +165,12 @@ body {
 
 .intro {
   text-align: center;
-  margin-bottom: 2rem;
+  margin-bottom: 1.25rem;
 }
 
 .intro__title {
   margin: 0 0 0.5rem;
-  font-size: clamp(1.9rem, 6vw, 2.75rem);
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
   line-height: 1.15;
   letter-spacing: -0.02em;
 }
@@ -184,7 +184,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  gap: 0.75rem;
 }
 
 .reel__title {
@@ -221,7 +221,7 @@ body {
 
 .reel__more {
   margin: -0.5rem 0 0;
-  max-width: 540px;
+  max-width: 440px;
   font-size: 0.95rem;
   color: var(--muted);
   text-align: center;
@@ -239,7 +239,7 @@ body {
 
 .reel__frame {
   width: 100%;
-  max-width: 540px;
+  max-width: 440px;
   display: flex;
   justify-content: center;
 }
@@ -249,7 +249,7 @@ body {
 .reel__frame iframe {
   width: 100% !important;
   min-width: 0 !important;
-  max-width: 540px !important;
+  max-width: 440px !important;
   margin: 0 auto !important;
   border-radius: var(--radius) !important;
 }
@@ -270,7 +270,7 @@ body {
 }
 
 .footer {
-  margin-top: 2.5rem;
+  margin-top: 1.75rem;
   text-align: center;
   font-size: 0.8rem;
   color: var(--muted);
