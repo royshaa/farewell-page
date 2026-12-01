@@ -86,6 +86,13 @@
 
   dismissButton.addEventListener('click', closeModal);
 
+  // Clicking anywhere outside the card also closes the pop-up
+  modal.addEventListener('click', function (event) {
+    if (event.target === modal) {
+      closeModal();
+    }
+  });
+
   // Keyboard: Escape closes, Tab stays on the single button
   modal.addEventListener('keydown', function (event) {
     if (event.key === 'Escape') {
